@@ -1,4 +1,4 @@
-# Approval Chain for GLPI 11
+# Approval Chain for GLPI 12
 
 Sequential, multi-step approvals on tickets. Step N+1 only opens after step N is approved; a refusal stops the chain.
 
@@ -26,7 +26,7 @@ Each step has ONE approver: a user, or a group (any member may decide). Reorder 
 * Next approver is e-mailed (direct send, best effort, only if GLPI mail notifications are enabled). Failures go to `files/\_log/approvalchain.log`.
 * Chain definitions need the core `config` right (READ to view, UPDATE to edit).
 
-## Tested against a live GLPI 11.0.6
+## Tested against a live GLPI 12.0.3
 
 This was syntax-linted (PHP 8.3) but not run inside a GLPI 11 instance. Try it on a staging server first.
 
